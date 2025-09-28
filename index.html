@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog Basis Data - UBP Karawang</title>
+</head>
+<body>
+  <header>
+    <h1>Blog Basis Data</h1>
+    <p>UBP Karawang</p>
+  </header>
+
+  <!-- Postingan ditulis manual -->
+  <section>
+    <h2>Post 1: Apa yang anda harapkan dari MK Basis Data</h2>
+    <p>Saya berharap dapat memahami dasar-dasar pengelolaan data, perancangan basis data, serta menguasai SQL agar bisa diterapkan dalam dunia nyata.</p>
+  </section>
+
+  <section>
+    <h2>Post 2: Apa itu Basis Data</h2>
+    <p>Basis data adalah kumpulan data terpusat dan terstruktur yang disimpan secara sistematis di komputer, sehingga mudah diakses, dikelola, dan diperbarui.</p>
+  </section>
+
+  <section>
+    <h2>Post 3: Apa itu Conceptual DB</h2>
+    <p>Model konseptual database adalah representasi tingkat tinggi yang menggambarkan struktur logis data, hubungan antar entitas, dan aturan bisnis.</p>
+  </section>
+
+  <section>
+    <h2>Post 4: Apa itu Physical Model</h2>
+    <p>Physical Model adalah tahap perancangan basis data yang berfokus pada implementasi teknis, seperti tipe data, panjang data, tabel, dan indeks pada DBMS.</p>
+  </section>
+
+  <footer>
+    <p>Kunjungi Website Kampus:</p>
+    <a class="btn-logo" href="https://www.ubpkarawang.ac.id" target="_blank">
+      <img src="assets/UBPK.png" alt="UBP Karawang"/>
+    </a>
+    <p>&copy; 2025 Blog Basis Data - UBP Karawang</p>
+  </footer>
+
+  <script>
+    // Styling via JavaScript
+    document.body.style.fontFamily = "Arial, sans-serif";
+    document.body.style.background = "#f4f4f4";
+    document.body.style.margin = "0";
+    document.body.style.padding = "0";
+
+    // Header
+    let header = document.querySelector("header");
+    header.style.background = "#004aad";
+    header.style.color = "white";
+    header.style.textAlign = "center";
+    header.style.padding = "20px";
+
+    // Section
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => {
+      sec.style.background = "white";
+      sec.style.margin = "20px auto";
+      sec.style.padding = "20px";
+      sec.style.maxWidth = "800px";
+      sec.style.borderRadius = "10px";
+      sec.style.boxShadow = "0 2px 5px rgba(0,0,0,0.1)";
+    });
+
+    // Judul
+    let titles = document.querySelectorAll("h2");
+    titles.forEach(h2 => {
+      h2.style.color = "#004aad";
+    });
+
+    // Footer
+    let footer = document.querySelector("footer");
+    footer.style.textAlign = "center";
+    footer.style.padding = "20px";
+    footer.style.background = "#004aad";
+    footer.style.color = "white";
+
+    // Logo
+    let logo = document.querySelector(".btn-logo img");
+    logo.style.width = "60px";          // kecil
+    logo.style.height = "60px";
+    logo.style.borderRadius = "50%";   // lingkaran
+    logo.style.objectFit = "cover";
+    logo.style.border = "2px solid white";
+    logo.style.transition = "transform 0.3s";
+
+    logo.addEventListener("mouseover", () => {
+      logo.style.transform = "scale(1.1)";
+    });
+    logo.addEventListener("mouseout", () => {
+      logo.style.transform = "scale(1)";
+    });
+  </script>
+</body>
+</html>
